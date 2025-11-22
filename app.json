@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "AR Furniture Visualizer",
+    "slug": "ar-furniture-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app needs camera access to use AR features and capture furniture photos.",
+        "NSPhotoLibraryUsageDescription": "This app needs photo library access to select furniture images."
+      },
+      "bundleIdentifier": "com.arfurniture.app"
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "package": "com.arfurniture.app"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AR Furniture to access your camera for AR visualization and photo capture."
+        }
+      ]
+    ]
+  }
+}
